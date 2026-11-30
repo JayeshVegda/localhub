@@ -9,6 +9,8 @@
 
 Built for Linux developers running local AI stacks (Ollama, ComfyUI), scrapers, databases, and microservices who want one-click **Start / Stop / Restart**, port conflict detection, and real-time log inspection without Docker Desktop or heavy orchestrators.
 
+![LocalHub Dashboard](assets/dashboard.png)
+
 ---
 
 ## Key Features
