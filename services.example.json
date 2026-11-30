@@ -1,0 +1,35 @@
+[
+  {
+    "id": "ollama",
+    "name": "Ollama LLM Engine",
+    "category": "AI & Vision",
+    "unit": "ollama.service",
+    "scope": "system",
+    "port": 11434,
+    "url": "http://127.0.0.1:11434",
+    "description": "Local model runner for Llama, Mistral, and Qwen",
+    "icon": "terminal"
+  },
+  {
+    "id": "disk-sentinel",
+    "name": "Disk Sentinel",
+    "category": "Core & Utilities",
+    "unit": "disk-sentinel.service",
+    "scope": "user",
+    "port": 8787,
+    "url": "http://127.0.0.1:8787",
+    "description": "Read-only Btrfs & Linux storage dashboard",
+    "icon": "hard-drive"
+  },
+  {
+    "id": "syncthing",
+    "name": "Syncthing File Sync",
+    "category": "Core & Utilities",
+    "unit": "syncthing.service",
+    "scope": "user",
+    "port": 8384,
+    "url": "http://127.0.0.1:8384",
+    "description": "Continuous decentralized peer-to-peer file synchronization",
+    "icon": "refresh-cw"
+  }
+]

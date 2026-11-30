@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.db
+*.db-shm
+*.db-wal
+*.bak*
+*.orig_bak
+*.remote_bak
+.env
+
+# Local workstation service registry (use services.example.json as template)
+services.json
